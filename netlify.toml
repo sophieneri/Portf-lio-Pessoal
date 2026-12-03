@@ -1,0 +1,5 @@
+# Static HTML/CSS site: no build step. Publish the folder that contains index.html
+# so that root-relative paths like /style/style.css resolve correctly.
+[build]
+  publish = "PortfolioPessoal"
+  command = ""
